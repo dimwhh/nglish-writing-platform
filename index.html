@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Writing &amp; Learning Platform</title>
+  <meta name="description" content="Çevrimdışı çalışan İngilizce yazma ve öğrenme platformu: essay, e-posta, paragraf, kural tabanlı analiz, kelime tekrarı ve sınav simülasyonu.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    /* apply the saved theme before first paint to avoid a flash */
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('ewp.settings') || '{}');
+        var t = s.theme || 'system';
+        var dark = t === 'dark' || (t === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      } catch (e) { /* storage unavailable or corrupt: storage.js handles it */ }
+    })();
+  </script>
+</head>
+<body>
+  <div id="app">
+    <noscript><p style="padding:24px;font-family:sans-serif">Bu uygulama JavaScript gerektirir. Lütfen tarayıcında JavaScript’i etkinleştir.</p></noscript>
+  </div>
+
+  <!-- Content banks -->
+  <script src="assets/js/data/essays-a.js"></script>
+  <script src="assets/js/data/essays-b.js"></script>
+  <script src="assets/js/data/vocab.js"></script>
+  <script src="assets/js/data/phrases.js"></script>
+  <script src="assets/js/data/writing-tasks.js"></script>
+  <script src="assets/js/data/lessons.js"></script>
+  <!-- Core -->
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/grammar.js"></script>
+  <script src="assets/js/analyzer.js"></script>
+  <script src="assets/js/vocabulary.js"></script>
+  <script src="assets/js/learning.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <!-- Views -->
+  <script src="assets/js/studio.js"></script>
+  <script src="assets/js/tasks.js"></script>
+  <script src="assets/js/centers.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
